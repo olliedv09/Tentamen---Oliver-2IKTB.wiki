@@ -16,4 +16,15 @@ _<u>Digitale trusler</u> er en potensiell fare eller hendelse som kan oppstå. D
 
 _<u>Verdier</u> er data eller systemer som er har en viktig betydning for en person og som derfor må beskyttes. Verdier kan være sårbarheter, då det er potensielle ting som folk har lyst å få tilgang på. Den mest verdifulle verdien i dag er data, og derfor er det spesielt viktig at vi tar godt vare på vår data og beskytter den grundig._
 
+![Verdier i IT sammenheng:](https://media.snl.no/media/327484/article_topimage_datamodell-topp.jpg)
+
+[Linken til bildet:](https://www.google.com/search?sca_esv=97434c5b33f9257a&sxsrf=AKL5yDimYIzl6G44qG8ubCJHTr6d2LI3yw:1797493230157&udm=2&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3heEnavFF_j9hZeyf69XdCaHq0_iQtQGyIgvLIkvguogsn5lpXCK61dDlcDCHUeTQqY41_tY9MnBzPGw4dMKHILVrU7_yLLX_TVG0egeek0IgxMHP-ssIx46iOUnF8lOGAePYNK6jeFqZmEaHikkySsKFITPu&q=verdier+i+IT+sammenheng&sa=X&ved=2ahUKEwjGsOCL-NmYAxX1FRAIHZ4yMWQQtKgLegQIHRAB&biw=1536&bih=730&dpr=1.25#sv=CAMSUxoyKhBlLVNlZUs2VnRsc19vcWtNMg5TZWVLNlZ0bHNfb3FrTToOSXRhTlNodjlFSktsOE0gBCoXCgFzEhBlLVNlZUs2VnRsc19vcWtNGAEwAVACGAcg44b42w9KCBACGAEgAigB)
+
+
 ### **Sårbarheter**
+
+_<u>Sårbarheter er svakheter i et system og har minst en person som vet om denne svakheten og kan utnytte den ved å bryte gjennom systemets sikkerhetsmekanismer. Det er et forhold mellom sårbarheter og digitale trusler, vi vet at om du ikke passer på å beskytte systemet ditt mot sårbarheter, så kan digitale trusler være en fare for systemet ditt. Det finnes noen ulike typer sårbarheter:
+
+1. Mangel på kryptering, for eksempel at du ikke har gjort noen av krypteringsmetodene for å gjøre for eksempel passord eller annet viktig informasjon sikret.
+
+2. Bruk av komponenter som har kjente sikkerhetsproblemer, det er absolutt ikke en smart ide, då du kan lett bli utsatt for et angrep.
