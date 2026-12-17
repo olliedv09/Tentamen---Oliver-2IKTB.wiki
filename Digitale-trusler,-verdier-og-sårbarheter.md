@@ -6,6 +6,8 @@ _<u>Digitale trusler</u> er en potensiell fare eller hendelse som kan oppstå. D
 
 ![Digitale trusler](https://s3.eu-north-1.amazonaws.com/cdn-site.mediaplanet.com/app/uploads/sites/17/2025/06/02144656/vicky-1748868414-Datatilsynet_1.jpg)
 
+[Linken til bildet:](https://www.google.com/search?sca_esv=97434c5b33f9257a&sxsrf=AKL5yDiojyiW9dJcZGn_z9wDvSvgLV3WpA:1797492796655&udm=2&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3heEnavFF_j9hZeyf69XdCaHq0_iQtQGyIgvLIkvguogsn5lpXCK61dDlcDCHUeTQqY41_tY9MnBzPGw4dMKHILVrU7_yLLX_TVG0egeek0IgxMHP-ssIx46iOUnF8lOGAePYNK6jeFqZmEaHikkySsKFITPu&q=digitale+trusler&sa=X&ved=2ahUKEwiMxoW99tmYAxXoKBAIHXebEnEQtKgLegQIGhAB&biw=1536&bih=730&dpr=1.25#sv=CAMSUxoyKhBlLWltbkktYUhXQlhibk1NMg5pbW5JLWFIV0JYYm5NTToOckxjWHFCZ0hsVFEzTE0gBCoXCgFzEhBlLWltbkktYUhXQlhibk1NGAEwAVACGAcglMPP5Q1KCBACGAEgAigB)
+
 - <u>Identity theft</u>, som er når noen stjeler identiteten din for å bruke din informasjon til å for eksempel kjøpe noe under ditt navn.
 
 - <u>Malware</u>, som kan for eksempel være skadelige programvarer som du kanskje har lastet ned på for eksempel PC-en din. Disse programvarene kan ha koder inne i seg som er bygget for å stjele sensitiv informasjon som er viktig for deg.
