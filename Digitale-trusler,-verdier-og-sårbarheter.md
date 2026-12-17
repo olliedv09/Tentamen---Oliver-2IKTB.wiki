@@ -14,7 +14,7 @@ _<u>Digitale trusler</u> er en potensiell fare eller hendelse som kan oppstå. D
 
 ### **Verdier**
 
-_<u>Verdier</u> er data eller systemer som er har en viktig betydning for en person og som derfor må beskyttes. Verdier kan være sårbarheter, då det er potensielle ting som folk har lyst å få tilgang på. Den mest verdifulle verdien i dag er data, og derfor er det spesielt viktig at vi tar godt vare på vår data og beskytter den grundig._
+_<u>Verdier</u> er data eller systemer som er har en viktig betydning for en person og som derfor må beskyttes. Verdier kan være <u>sårbarheter</u>, då det er potensielle ting som folk har lyst å få tilgang på. Den mest verdifulle verdien i dag er <u<data</u>, og derfor er det spesielt viktig at vi tar godt vare på vår data og beskytter den grundig._
 
 ![Verdier i IT sammenheng:](https://media.snl.no/media/327484/article_topimage_datamodell-topp.jpg)
 
@@ -23,11 +23,11 @@ _<u>Verdier</u> er data eller systemer som er har en viktig betydning for en per
 
 ### **Sårbarheter**
 
-_<u>Sårbarheter</u> er svakheter i et system og har minst en person som vet om denne svakheten og kan utnytte den ved å bryte gjennom systemets sikkerhetsmekanismer. Det er et forhold mellom sårbarheter og digitale trusler, vi vet at om du ikke passer på å beskytte systemet ditt mot sårbarheter, så kan digitale trusler være en fare for systemet ditt. Det finnes noen ulike typer sårbarheter:_
+_<u>Sårbarheter</u> er svakheter i et <u>system</u> og har minst en person som vet om denne svakheten og kan utnytte den ved å bryte gjennom systemets <u>sikkerhetsmekanismer</u>. Det er et forhold mellom <u>sårbarheter</u> og <u>digitale trusler</u>, vi vet at om du ikke passer på å beskytte systemet ditt mot sårbarheter, så kan digitale trusler være en fare for systemet ditt. Det finnes noen ulike typer sårbarheter:_
 
-1. Mangel på kryptering, for eksempel at du ikke har gjort noen av krypteringsmetodene for å gjøre for eksempel passord eller annet viktig informasjon sikret.
+1. Mangel på <u>kryptering</u>, for eksempel at du ikke har gjort noen av krypteringsmetodene for å gjøre for eksempel passord eller annet viktig informasjon sikret.
 
-2. Bruk av komponenter som har kjente sikkerhetsproblemer, det er absolutt ikke en smart ide, då du kan lett bli utsatt for et angrep.
+2. Bruk av komponenter som har kjente <u>sikkerhetsproblemer</u>, det er absolutt ikke en smart ide, då du kan lett bli utsatt for et angrep.
 
 ![Sårbarheter:](https://a-2.no/wp-content/uploads/2025/08/iStock.com-Jbaramee2554.jpg)
 
